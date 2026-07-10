@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1a1a"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0" stop-color="#2a2a2a"/>
+      <stop offset="1" stop-color="#111111"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)" opacity="0.6"/>
+  <g fill="none" stroke="#2f2f2f" stroke-width="1.2" opacity="0.5">
+    <circle cx="400" cy="360" r="150"/>
+    <path d="M170 1000 C170 760 250 640 400 640 C550 640 630 760 630 1000"/>
+  </g>
+  <g fill="#3a3a3a">
+    <circle cx="400" cy="360" r="132"/>
+    <path d="M188 1000 C188 780 258 672 400 672 C542 672 612 780 612 1000 Z"/>
+  </g>
+  <text x="400" y="905" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="30" letter-spacing="6" fill="#8a8a8a" font-weight="600">MUHAMMAD ADIL K</text>
+  <text x="400" y="948" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="17" letter-spacing="3" fill="#5f5f5f">DROP YOUR PHOTO AS profile.jpg</text>
+</svg>
